@@ -135,6 +135,7 @@ I am happy to discuss research and open-source collaboration in:
 - education and science communication.
 
 The best starting point is the relevant repository or my [GitHub profile](https://github.com/karinaurazova).
+
 e-mail: karina_urazova@icloud.com
 ---
 
